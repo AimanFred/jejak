@@ -1,0 +1,32 @@
+{
+    "name": "server",
+    "version": "1.0.0",
+    "description": "Server package for the Jejak application, providing GraphQL API and database interactions.",
+    "main": "index.js",
+    "scripts": {
+        "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+        "db:push": "drizzle-kit push",
+        "db:studio": "drizzle-kit studio",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "dotenv": "^18.0.10",
+        "drizzle-orm": "^0.45.4",
+        "express": "^5.3.0",
+        "graphql": "^17.1.0",
+        "graphql-yoga": "^6.1.1",
+        "postgres": "^4.1.1"
+    },
+    "devDependencies": {
+        "@graphql-tools/load-files": "^8.0.10",
+        "@graphql-tools/merge": "^10.0.10",
+        "@types/express": "^5.0.6",
+        "@types/node": "^26.6.11",
+        "drizzle-kit": "^0.31.11",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^7.0.2"
+    }
+}
